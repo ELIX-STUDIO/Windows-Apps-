@@ -1,0 +1,10 @@
+# Сборка Pulse Explorer
+
+Требуется Windows, .NET Framework 4.8 и компилятор C# (C# 5 или новее). Установщики Pulse Explorer и PulseTask включают исходник и собирают программу самостоятельно на Windows. Не запускайте BAT для просмотра исходников: откройте его в текстовом редакторе.
+
+В каждой папке src есть код, манифест и конфигурация приложения. Для самостоятельной компиляции из соответствующей папки можно использовать csc.exe из .NET Framework с параметрами /langversion:5 /target:winexe /optimize+ /codepage:65001 /platform:x64, заменив на x86 для 32-битной системы.
+
+
+- Pulse Explorer: все *.cs; ссылки System.Windows.Forms.dll, System.Drawing.dll, System.Core.dll; /win32icon:PulseExplorer.ico /win32manifest:app.manifest /out:PulseExplorer.exe.
+
+Для всех приложений сохраняйте соответствующий *.exe.config рядом с exe. Входящие в поставку SDK-компоненты WebView2 распространяются согласно их отдельным лицензии и уведомлениям.
