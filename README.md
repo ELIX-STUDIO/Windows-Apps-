@@ -2,11 +2,13 @@
 
 Три независимых приложения для Windows 10/11 с русскоязычным интерфейсом. Текущие сборки:
 
-| Программа | Версия | Установщик |
-| --- | --- | --- |
-| **Horizon** — браузер на Chromium/WebView2 | 1.2 | [Скачать BAT](./downloads/Horizon-1.2-Setup.bat?raw=true) |
-| **Pulse Explorer** — файловый менеджер | 1.8 | [Скачать BAT](./downloads/PulseExplorer-1.8-Setup.bat?raw=true) |
-| **PulseTask** — диспетчер задач | 2.5 | [Скачать BAT](./downloads/PulseTask-2.5-Setup.bat?raw=true) |
+| Программа | Версия | Подробнее перед установкой | Установщик |
+| --- | --- | --- | --- |
+| **Horizon** — браузер на Chromium/WebView2 | 1.2 | [Что это и что меняет](./docs/Horizon.md) | [Скачать BAT](./downloads/Horizon-1.2-Setup.bat?raw=true) |
+| **Pulse Explorer** — файловый менеджер | 1.8 | [Что это и что меняет](./docs/PulseExplorer.md) | [Скачать BAT](./downloads/PulseExplorer-1.8-Setup.bat?raw=true) |
+| **PulseTask** — диспетчер задач | 2.5 | [Что это и что меняет](./docs/PulseTask.md) | [Скачать BAT](./downloads/PulseTask-2.5-Setup.bat?raw=true) |
+
+Перед установкой ознакомьтесь с руководством выбранного приложения: там описаны механизм работы, изменения в системе, хранение данных, ограничения и способ удаления. Все три программы могут использоваться независимо.
 
 ## Установка
 
