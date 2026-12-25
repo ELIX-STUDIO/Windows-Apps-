@@ -1,0 +1,3 @@
+2fe52019b9b7a920ff9ef2b09d24b4729d8a4bdce7a2fd5c8294694c0e371f79  downloads/Horizon-1.2-Setup.bat
+ea49fb4bee495ad31eb69415461bfd8e0b06e1dc8d566550b16863ae1da043c4  downloads/PulseExplorer-1.8-Setup.bat
+75a7203df9705d292ee12ee2619ba7efc101d93b4dbd6b9bce6b27697b79c617  downloads/PulseTask-2.5-Setup.bat
